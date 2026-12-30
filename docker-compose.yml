@@ -1,0 +1,11 @@
+services:
+  shop-bot:
+    build: .
+    restart: unless-stopped
+    # Run as your host user so the bind-mounted data/ stays writable.
+    user: "${UID:-1000}:${GID:-1000}"
+    env_file:
+      - .env
+    volumes:
+      # Persist the SQLite orders database on the host.
+      - ./data:/app/data
