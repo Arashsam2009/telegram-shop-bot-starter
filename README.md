@@ -172,3 +172,24 @@ Commands: `/start`, `/catalog`, `/add <code> [qty]`, `/remove <code>`,
 `/cart`, `/clear`, `/checkout`, `/help`. Prices in the sample catalog are
 integer amounts in تومان (toman). Docker and docker-compose files are
 included. Licensed under MIT.
+
+
+---
+
+## حمایت و سفارش نسخه Pro
+
+این پروژه رایگان و متن‌باز است. برای نصب و راه‌اندازی برای فروشگاه شما، اتصال درگاه پرداخت، پنل مدیریت و شخصی‌سازی ربات، اول یک Issue باز کنید تا قیمت و جزئیات را توافق کنیم؛ بعد پرداخت با USDT انجام می‌شود.
+
+- **شبکه:** فقط BNB Chain (BEP20) — روی شبکه‌ی دیگری نفرستید، چون قابل بازیابی نیست.
+- **آدرس USDT (BEP20):** `0x03F66F98A4f40FCCf3635dC67C055cf47Ec0153B`
+
+حمایت مالی داوطلبانه هم به همین آدرس ممکن است. ممنون از حمایتتان! 🙏
+
+## Support & Pro orders
+
+This project is free and open source. For Pro/custom work, please open an Issue first so we can agree on scope and price before payment.
+
+- **Network:** BNB Chain (BEP20) only — do not send on any other network.
+- **USDT (BEP20) address:** `0x03F66F98A4f40FCCf3635dC67C055cf47Ec0153B`
+
+Voluntary tips to the same address are welcome. Thank you!
